@@ -1,0 +1,287 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-25T16:00:00-08:00",
+  "sources_folder_id": "1gz0uu1imR8n8gFpcivnMuT7WTW1hms3T",
+  "excluded_topics": [
+    "Autonomous Factory"
+  ],
+  "tombstones": {
+    "SRC_09": "결번 (이관 전 삭제 또는 미편입)",
+    "SRC_10": "결번 (이관 전 삭제 또는 미편입)",
+    "SRC_11": "결번 (이관 전 삭제 또는 미편입)",
+    "SRC_12": "결번 (이관 전 삭제 또는 미편입)"
+  },
+  "count": 27,
+  "sources": [
+    {
+      "src_num": 1,
+      "src_file": "SRC_01_2026-12-25_AI_오픈소스_데일리_브리핑_제1호.md",
+      "src_drive_id": "1B9kjEF-iVbhBLfhhi4OI_yzf0hcIrLMB",
+      "drive_id": "1QqL2NOOvpIUNNOKm_EKn_Brpl9M4PRvGj7-87Jz0SsU",
+      "title": "2026-12-25 AI & 오픈소스 데일리 브리핑 (제1호)",
+      "doc_type": "gdoc",
+      "modified": "2026-12-24",
+      "domain": "AI-Ecosystem"
+    },
+    {
+      "src_num": 2,
+      "src_file": "SRC_02_HANDOFF_labor_radar_layer2.md",
+      "src_drive_id": "1TLip4DRTPDD71Ci9jZDEdooWyV_R8nQE",
+      "drive_id": "1BxXcVvi9TuuxT1woxwlsqxzcanQ49DY6",
+      "title": "HANDOFF_labor_radar_layer2.md",
+      "doc_type": "markdown",
+      "modified": "2026-12-18",
+      "domain": "Labor-Law"
+    },
+    {
+      "src_num": 3,
+      "src_file": "SRC_03_캐싱_기반_컴플라이언스_설계.md",
+      "src_drive_id": "16MvKrQyZ0sP3ebIvwtSn4as6I9ZyITxb",
+      "drive_id": "1F688AzGs8iW_ySCY5lzm53ErWI2azKqmDtJ5F4t1h4Q",
+      "title": "캐싱 기반 컴플라이언스 설계 (2026-12-17)",
+      "doc_type": "gdoc",
+      "modified": "2026-12-17",
+      "domain": "HR-AX"
+    },
+    {
+      "src_num": 4,
+      "src_file": "SRC_04_HR_버티컬_워크플로우_구성_사례.md",
+      "src_drive_id": "1ZxnU_oS5xNpdbKwSdn_oaF34A3Mj-z6t",
+      "drive_id": "1wEhOOejjnX6ZTGwJCvi0cphWlyewsZTk15qFzQ7fvEg",
+      "title": "HR 버티컬 워크플로우(Vertical HR Workflow) 구성 사례",
+      "doc_type": "gdoc",
+      "modified": "2026-12-01",
+      "domain": "HR-AX"
+    },
+    {
+      "src_num": 5,
+      "src_file": "SRC_05_PRI_HR_AX_운영_아키텍처_제안.md",
+      "src_drive_id": "1G2Bgtid63oklBKuXleDJI5eAOKjJPJz2",
+      "drive_id": "1HqCN0t2ctU-JPifOuvXzdy0VBf51yZqKy3W97SntAoA",
+      "title": "PRI HR AX 운영 아키텍처 제안 — 외부 인프라 활용 중심 v0.1",
+      "doc_type": "gdoc",
+      "modified": "2026-11-07",
+      "domain": "HR-AX"
+    },
+    {
+      "src_num": 6,
+      "src_file": "SRC_06_HR_멀티_에이전트_구현_플랜.md",
+      "src_drive_id": "1ViAT01dT8HkmQ95W2OQvIQvaIlqdWCSJ",
+      "drive_id": "1HruHbofyEIQvXHByArsK5gFrMBxd6xLN1yD_i8s24ik",
+      "title": "HR 멀티 에이전트 구현 플랜 & 실행 가이드",
+      "doc_type": "gdoc",
+      "modified": "2026-10-26",
+      "domain": "HR-AX"
+    },
+    {
+      "src_num": 7,
+      "src_file": "SRC_07_Workday_Work_Intelligence_심층_분석.md",
+      "src_drive_id": "16-9R9uOvnm4JVTNGV_dul-taZYDFYqEG",
+      "drive_id": "1yYEuM_hb0L4tSWkS73AbqAtrPyQZHo53QBfx0aczGWI",
+      "title": "Workday Work Intelligence 심층 분석",
+      "doc_type": "gdoc",
+      "modified": "2026-10-18",
+      "domain": "HR-AX"
+    },
+    {
+      "src_num": 8,
+      "src_file": "SRC_08_Orkes_사용_가이드.md",
+      "src_drive_id": "1DslRO5rOp6fP1aZisQOfMboKF2qaXj5Q",
+      "drive_id": "11qKs6AZABI56YOGFgBS5WUpLLfxQyJr9LIHIEJ4VJuo",
+      "title": "Orkes 사용 가이드 — HR 에이전트 1호 루프 올리기",
+      "doc_type": "gdoc",
+      "modified": "2026-10-14",
+      "domain": "HR-AX"
+    },
+    {
+      "src_num": 13,
+      "src_file": "SRC_13_AI_시대_개인의_생존과_1인_사업.md",
+      "src_drive_id": "18a5tcSfDxPlmvWxELWHRFxOoWhsskYBH",
+      "drive_id": "1xYA29NNLLWrYKOOVvFSXxPJSDoA1C2xLEi6ATBNbdpQ",
+      "title": "AI 시대 개인의 생존과 1인 사업: 대화 정리",
+      "doc_type": "gdoc",
+      "modified": "2026-12-01",
+      "domain": "Personal-Strategy"
+    },
+    {
+      "src_num": 14,
+      "src_file": "SRC_14_쿠르트_레빈과_액션리서치_정리.md",
+      "src_drive_id": "1wH04ekBMfIg9FT2kSdemqZHvB7sN1RGG",
+      "drive_id": "1rBLGrd73xubYBozA-6lOEZDMXYiFff6zGqU5RtauOIo",
+      "title": "쿠르트 레빈과 액션리서치 정리",
+      "doc_type": "gdoc",
+      "modified": "2026-12-01",
+      "domain": "Personal-Strategy"
+    },
+    {
+      "src_num": 15,
+      "src_file": "SRC_15_취향이_무기가_되는_시대.md",
+      "src_drive_id": "1mVpCLWjkVFOjccQ7bhH9MzinmHmgYYDe",
+      "drive_id": "1xz6OGP-ZgQk4L_XJXdcq0d4uw9vrMZek6G8cDpdLNfE",
+      "title": "[블로그] 취향이 무기가 되는 시대",
+      "doc_type": "gdoc",
+      "modified": "2026-10-11",
+      "domain": "Personal-Strategy"
+    },
+    {
+      "src_num": 16,
+      "src_file": "SRC_16_퇴직연금_급여시점2_연령기준.md",
+      "src_drive_id": "1oIvkd8JQ1er0WgBpq1pYUSKO4xv7T7oJ",
+      "drive_id": "1SJk-KSNvNWeKofy3gnMbl5Z2KZW7oNGl42QV7m_xMTg",
+      "title": "퇴직연금 급여시점 2: 연령기준",
+      "doc_type": "gdoc",
+      "modified": "2026-10-30",
+      "domain": "Labor-Law"
+    },
+    {
+      "src_num": 17,
+      "src_file": "SRC_17_모델하네스_에이전트_추천.md",
+      "src_drive_id": "1EYhn8XZLC9in8QKrYhjEUN4zO3A8cihp",
+      "drive_id": "1jBuntb_kO7JChTNStypKj1E4ETGWch_oCVNdCUnxaaE",
+      "title": "클로드코드를 대체하는 모델하네스 에이전트를 추천 제안해줘",
+      "doc_type": "gdoc",
+      "modified": "2026-10-29",
+      "domain": "AI-Ecosystem"
+    },
+    {
+      "src_num": 18,
+      "src_file": "SRC_18_Claude_플랜_코드_비용최적화.md",
+      "src_drive_id": "1odbrIU7kwDP7CJCKjIpKlYhHhYd4uOnl",
+      "drive_id": "1hhCVkcqh8XrSVFAgrSKYIjIzvr708kWIM7EvlBpoj30",
+      "title": "Claude.ai에서 플랜, Claude Code에서 빌드하는 워크플로우 비용 최적화",
+      "doc_type": "gdoc",
+      "modified": "2026-10-29",
+      "domain": "AI-Ecosystem"
+    },
+    {
+      "src_num": 19,
+      "src_file": "SRC_19_AI_코딩모델_성능_가격_분석.md",
+      "src_drive_id": "1xyrcqZYmwlDR37daW1zciDRNdeJhqhIm",
+      "drive_id": "1DT4oSfLfpipV8HYiYztqaKfmx7wlNN6k_U9Z7izqlO8",
+      "title": "AI 코딩 모델 성능 및 가격 분석",
+      "doc_type": "gdoc",
+      "modified": "2026-01-18",
+      "domain": "AI-Ecosystem"
+    },
+    {
+      "src_num": 20,
+      "src_file": "SRC_20_패스트캠퍼스_HRDer_AI_Agent_설계가이드.md",
+      "src_drive_id": "1ETyIzC7DEgdEDF6eeLbR7LsdLlo-rjCR",
+      "drive_id": "1XBf9jDQgVSAbObSZTsOs-aGUvwNLHiAj7T9gjFT9Eko",
+      "title": "[패스트캠퍼스] HRDer를 위한 AI Agent 설계 가이드",
+      "doc_type": "gdoc",
+      "modified": "2026-02-01",
+      "domain": "HR-AX"
+    },
+    {
+      "src_num": 21,
+      "src_file": "SRC_21_EX_OI_통합_전략_로드맵.md",
+      "src_drive_id": "1sgjVQJDXr2nKBDb9vOGJhYtTA35M3vad",
+      "drive_id": "1ZUCj1K-noVwf52x0_4C5ruLxaJlx8xVm",
+      "title": "EX Intelligence × Organizational Intelligence 통합 전략 로드맵",
+      "doc_type": "markdown",
+      "modified": "2026-05-01",
+      "domain": "HR-AX"
+    },
+    {
+      "src_num": 22,
+      "src_file": "SRC_22_2026_AX_역량강화_업무계획.md",
+      "src_drive_id": "1ykEFrg5XdTwLRqdi3rayxH0NwBMzMpS0",
+      "drive_id": "1MYbLy4jGPnAJcm2ttakts0Gr3QIQJ-wL",
+      "title": "2026년 AX 역량강화 업무계획",
+      "doc_type": "markdown",
+      "modified": "2026-02-01",
+      "domain": "HR-AX"
+    },
+    {
+      "src_num": 23,
+      "src_file": "SRC_23_결과말고_조건을_바꿔라_불교철학_1편.md",
+      "src_drive_id": "1KgImDw7AaSwmWYYjdQ2-bD-phRxctDgj",
+      "drive_id": "1u7ZWpO3qCRwwDgsix9l9mEBdETuqrpvMZhbR0T9QCqs",
+      "title": "[네이버 블로그] 결과 말고 조건을 바꿔라 - 불교철학 쉽게 이해하기 1편",
+      "doc_type": "gdoc",
+      "modified": "2026-10-11",
+      "domain": "Personal-Strategy"
+    },
+    {
+      "src_num": 24,
+      "src_file": "SRC_24_반복_가능한_구조를_현실에_구현하는_법.md",
+      "src_drive_id": "1m9T1BvUnZCI--kV7aDoDwhHZEye8CQtX",
+      "drive_id": "1f_8Yoibh5XuiWfCpcEzMwDleYmx0VirUJMd2K5rGQ-g",
+      "title": "반복 가능한 구조를 현실에 구현하는 법",
+      "doc_type": "gdoc",
+      "modified": "2026-10-08",
+      "domain": "Personal-Strategy"
+    },
+    {
+      "src_num": 25,
+      "src_file": "SRC_25_Physical_AI_산업인력_직무교육_설계.md",
+      "src_drive_id": "124Zzu3IiDYuOSfulQ4mw7g3uXpPgYsP9",
+      "drive_id": "1IXKUZlbplPMmVxlIqObVXR6chaRONb8Llm4L1Cnw1bo",
+      "title": "Physical AI 시대의 산업 인력 직무 교육 설계 및 인력 개발 가이드",
+      "doc_type": "gdoc",
+      "modified": "2026-08-01",
+      "domain": "HR-AX"
+    },
+    {
+      "src_num": 26,
+      "src_file": "SRC_26_Paper_Building_Trust_in_HR_AI.md",
+      "src_drive_id": "1vm-WXlFmc1o-CiSDgEu2KTBn5j6ReLuz",
+      "drive_id": "1vD4d2M0NPwB09m-bgABpmFqj32Rnarqy",
+      "title": "[논문] Building Trust in HR AI",
+      "doc_type": "pdf",
+      "modified": "2026-02-12",
+      "domain": "HR-AX"
+    },
+    {
+      "src_num": 27,
+      "src_file": "SRC_27_Paper_Fairness_AI_Performance_Prediction.md",
+      "src_drive_id": "1gl_SPEhzOA6TyxG7g4TL2K4DXXbsAaGA",
+      "drive_id": "1bbL-CFtaFwM18hkvqxj_72XC3dz1rGY7",
+      "title": "[논문] Employees' perceptions of the fairness of AI-based performance prediction",
+      "doc_type": "pdf",
+      "modified": "2026-02-12",
+      "domain": "HR-AX"
+    },
+    {
+      "src_num": 28,
+      "src_file": "SRC_28_26년_본부별_HR_AX사례_분석_월례회.md",
+      "src_drive_id": "1adeDZ0Nd-H9FU5UwO5m0EQmTRVn1MJi5",
+      "drive_id": "1nlzUZazICIDbrlUS72qk8Nbh70vi8LjG",
+      "title": "[슬라이드] 26년 본부별 HR AX 사례 분석 월례회",
+      "doc_type": "pptx",
+      "modified": "2026-11-10",
+      "domain": "HR-AX"
+    },
+    {
+      "src_num": 29,
+      "src_file": "SRC_29_HR_Talent_Development_Vertical_Workflow.md",
+      "src_drive_id": "1npgQOvXCq-jCWv-OXixULZTlygITTpTo",
+      "drive_id": "1kg6NQKAoCo9Y3aCf9bFeZLsPhQf3gvTR",
+      "title": "[DOCX] HR Talent Development Vertical Workflow",
+      "doc_type": "docx",
+      "modified": "2026-12-01",
+      "domain": "HR-AX"
+    },
+    {
+      "src_num": 30,
+      "src_file": "SRC_30_LG_HR_Conference_HRBP_AX.md",
+      "src_drive_id": "1ck_Oidk5ywnkABwURj35Z6sgjAf2lolE",
+      "drive_id": "13Shywh5qM3WpMjpNGDix6FzJ28GT3-bM",
+      "title": "[CSP_memory] AX 업무효율화를 통한 HRBP 확대 운영체계",
+      "doc_type": "markdown",
+      "modified": "2026-09-16",
+      "domain": "HR-AX"
+    },
+    {
+      "src_num": 31,
+      "src_file": "SRC_31_Workflow_AX_Dashboard.md",
+      "src_drive_id": "1dCrhkbs-Rv_8qH-_T2IR7vUgx_RDjv2d",
+      "drive_id": "1b3Y3ue7iuKBtus95bTU-hgVRhfh1sOXT",
+      "title": "[CSP_memory] 개인 업무 AX 전환 워크플로우 인텔리전스 대시보드",
+      "doc_type": "markdown",
+      "modified": "2026-09-16",
+      "domain": "HR-AX"
+    }
+  ]
+}
